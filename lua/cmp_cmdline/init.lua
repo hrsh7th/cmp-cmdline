@@ -140,7 +140,6 @@ local definitions = {
         if is_option_name_completion and is_boolean_option(word) then
           table.insert(items, vim.tbl_deep_extend('force', {}, item, {
             label = 'no' .. word,
-            filterText = word,
           }))
         end
       end
